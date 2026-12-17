@@ -1,19 +1,19 @@
 class TidepackCli < Formula
   desc "Tidepack: snapshot, undo and hand off a coding agent's workspace"
   homepage "https://github.com/prawesh-12/tidepack#readme"
-  version "0.3.1"
+  version "0.3.2"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/prawesh-12/tidepack/releases/download/v0.3.1/tidepack-cli-aarch64-apple-darwin.tar.xz"
-    sha256 "8923b60dc702f9e19a847d78176578509f18d6f20c48d211317c4940ccc7ebc7"
+    url "https://github.com/prawesh-12/tidepack/releases/download/v0.3.2/tidepack-cli-aarch64-apple-darwin.tar.xz"
+    sha256 "24412d9e313d7d4a4d3f8342063b0ca317d48822b99a1a5c98985ab6762d162e"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/prawesh-12/tidepack/releases/download/v0.3.1/tidepack-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "2e970fc2560d996578f272124cfc4bb60cfad5bfd2896d882d9455e254a17cb7"
+      url "https://github.com/prawesh-12/tidepack/releases/download/v0.3.2/tidepack-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "17b1e19cd46f10912c699440ded64532e681bc8878626dfbe487447f43f546c8"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/prawesh-12/tidepack/releases/download/v0.3.1/tidepack-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "b51347943347828f6f051223ad860cd2afb412495d258b9ed640082ec5aeff6f"
+      url "https://github.com/prawesh-12/tidepack/releases/download/v0.3.2/tidepack-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "a9895ddef8573ae45b458ec4574fad9341bd3610264a9b3033d425174f6f6712"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
